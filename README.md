@@ -1,3 +1,3 @@
 # ox_inventory
 
-![Preview](images/preview.png)
+![Preview](image/preview.png)
